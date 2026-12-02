@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+pydantic
+peewee
+psycopg2-binary
+python-dotenv
+streamlit
+requests
+sentence-transformers
+chromadb
+ollama
+pytest
+httpx
+faster-whisper
+livekit-agents>=1.8,<2.0
+livekit-api>=1.0,<2.0
+websockets
